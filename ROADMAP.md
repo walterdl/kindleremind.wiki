@@ -1,1 +1,4 @@
-Test
+- Continue using pipenv until the first stable working version is reached.
+- Change to poetry to ease scripting execution. This should remove the need of using python-dotenv.
+- No need to use Terraform. Keep using CDK. The unification of scripts from poetry should ease the scripts execution of IaC.
+- Try poetry on the CLI client first, then apply it on the services layer.
